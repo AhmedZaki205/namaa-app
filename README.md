@@ -7,7 +7,7 @@
 **تطبيق أندرويد لمتابعة المدخرات وحساب الزكاة**<br>
 An Android app for savings and Zakah
 
-### [⬇ تحميل نماء 1.0.0 · Download NAMAA 1.0.0](https://github.com/AhmedZaki205/namaa-app/raw/main/NAMAA-1.0.0.apk)
+### [⬇ تحميل نماء 1.0.1 · Download NAMAA 1.0.1](https://github.com/AhmedZaki205/namaa-app/raw/main/NAMAA.apk)
 
 أندرويد 7 أو أحدث · 39 ميجابايت · مجاني<br>
 Android 7 or later · 39 MB · free
@@ -35,15 +35,16 @@ Android 7 or later · 39 MB · free
 2. إذا حذّرك Chrome من نوع الملف، فاختر **التنزيل على أي حال**.
 3. افتح الملف من الإشعارات. إذا طلب أندرويد الإذن، فاضغط **الإعدادات**، وفعّل **السماح من هذا المصدر**، ثم ارجع.
 4. اضغط **تثبيت**. قد يقول Play Protect إن المطوّر غير معروف، لأن التطبيق ليس على متجر Google Play.
-5. بعد التثبيت، أوقف **السماح من هذا المصدر**.
+5. للتحديث من إصدار سابق، ثبّت الملف الجديد فوق القديم ولا تحذف التطبيق.
+6. بعد التثبيت، أوقف **السماح من هذا المصدر**.
 
 عند أول تشغيل، يظهر لك **مفتاح الاستعادة**. اكتبه على ورقة واحفظه بعيدًا عن الهاتف. إذا ضاع المفتاح وكلمة المرور معًا، فلا يستطيع أحد استرجاع بياناتك.
 
 ## قبل أن تعتمد عليه
 
-- هذا أول إصدار. اختُبر على هاتف أندرويد افتراضي، ولم يُؤكَّد اختباره على هاتف حقيقي بعد.
+- هذا إصدار جديد. اختُبر على هاتف أندرويد افتراضي، ولم يُؤكَّد اختباره على هاتف حقيقي بعد.
 - **رمز البريد** لاستعادة كلمة المرور غير مربوط بعد. استخدم مفتاح الاستعادة.
-- **النسخ على Google Drive** غير مربوط بعد. احفظ نسخة في مجلد على الهاتف من الإعدادات، وانقلها إلى مكان آخر من وقت لآخر.
+- **النسخ على Google Drive** قيد الإعداد، وقد لا يعمل بعد. احفظ نسخة في مجلد على الهاتف من الإعدادات، وانقلها إلى مكان آخر من وقت لآخر.
 - سعر الفضة تقديري ما لم تكتب سعر المحل بنفسك.
 - حساب الزكاة للمساعدة، وليس فتوى. اسأل دار الإفتاء عن حالتك إذا كان لديك شك.
 
@@ -55,7 +56,7 @@ Android 7 or later · 39 MB · free
 
 | | |
 | --- | --- |
-| SHA-256 (file · الملف) | `0a3e42c4a26627332f21fd418cb32bcb9c25a8161bb1f2e5446b489ec5e33f2c` |
+| SHA-256 (file · الملف) | `b553912ad3ce44d1eb52b26bb86794b446a3593def921f77ac1d0060fcdf2a7b` |
 | SHA-256 (signing certificate · شهادة التوقيع) | `eeccf0996913bdde15aad99b982029d0e6646ba4c65a7330564ccb5bb6d47555` |
 | Package · معرّف التطبيق | `app.namaa.namaa` |
 
@@ -77,15 +78,16 @@ The figures in the pictures are sample data.
 2. If Chrome warns about the file type, choose **Download anyway**.
 3. Open the file from your notifications. If Android asks for permission, tap **Settings**, turn on **Allow from this source**, then go back.
 4. Tap **Install**. Play Protect may say the developer is unknown, because the app is not on Google Play.
-5. After installing, turn **Allow from this source** off again.
+5. To update from an earlier version, install the new file over the old one. Do not uninstall the app.
+6. After installing, turn **Allow from this source** off again.
 
 On first run the app shows a **recovery key**. Write it on paper and keep it away from the phone. If you lose both the key and the password, nobody can recover your data.
 
 ### Before you rely on it
 
-- This is the first version. It was tested on a virtual Android phone. Testing on a real phone is not confirmed yet.
+- This is a new app. It was tested on a virtual Android phone. Testing on a real phone is not confirmed yet.
 - The **email code** for a forgotten password is not connected yet. Use the recovery key.
-- **Google Drive copies** are not connected yet. Save a copy to a folder from Settings, and move it somewhere else from time to time.
+- **Google Drive copies** are being set up and may not work yet. Save a copy to a folder from Settings, and move it somewhere else from time to time.
 - The silver price is an estimate unless you type your shop's price.
 - The Zakah calculation is an aid, not a religious ruling.
 
