@@ -1,0 +1,12 @@
+{
+ "version": "1.2.4",
+ "url": "https://raw.githubusercontent.com/AhmedZaki205/namaa-app/754b8dd61a71825031dfa5021a80438ba2738b7a/NAMAA.apk",
+ "sha256": "2ba21956cf6154b26c884d58172b688832acf2b0466fecbce3cb33dcda55e022",
+ "size": 40129867,
+ "ar": [
+  "يتحقق نماء من التحديثات ويثبّتها من داخله."
+ ],
+ "en": [
+  "NAMAA checks for updates and installs them from inside the app."
+ ]
+}
