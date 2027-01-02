@@ -1,6 +1,9 @@
-@font-face { font-family: Alex; src: url(assets/assets/fonts/alexandria-arabic.ttf); unicode-range: U+0600-06FF, U+200C-200E; }
-@font-face { font-family: Alex; src: url(assets/assets/fonts/alexandria-latin.ttf); unicode-range: U+0000-00FF; }
-html, body { margin: 0; min-height: 100%; background: #061C18; color: #F3EFE4; font-family: Alex, -apple-system, sans-serif; -webkit-text-size-adjust: 100%; }
+@font-face { font-family: Vaz; font-weight: 100 900; src: url(assets/assets/fonts/vazirmatn.ttf); }
+@font-face { font-family: Man; font-weight: 200 800; src: url(assets/assets/fonts/manrope-latin.ttf); }
+html, body { margin: 0; min-height: 100%; background: #061C18; color: #F3EFE4; font-family: Vaz, -apple-system, sans-serif; -webkit-text-size-adjust: 100%; }
+/* From iOS 26 an app opened from the Home Screen starts one status bar too short, with a dead band below (WebKit 301108). A page taller than that makes iOS use the whole screen. */
+@media (display-mode: standalone) { html { min-height: min(100lvh, calc(100% + env(safe-area-inset-top))); } }
+.en { font-family: Man, Vaz, sans-serif; } .en button { font-family: Man, sans-serif; }
 [hidden] { display: none !important; }
 .e, .en .a { display: none; } .en .e { display: inline; }
 #edges { position: fixed; visibility: hidden; pointer-events: none; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
@@ -12,5 +15,5 @@ html, body { margin: 0; min-height: 100%; background: #061C18; color: #F3EFE4; f
 ol { list-style: none; counter-reset: s; padding: 0; margin: 22px 0; } li { counter-increment: s; position: relative; padding: 13px 48px 13px 0; border-top: 1px solid #24493E; line-height: 1.75; font-size: 15.5px; } .en li { padding: 13px 0 13px 48px; }
 li::before { content: counter(s, arabic-indic); position: absolute; inset-inline-start: 0; top: 14px; width: 32px; height: 32px; line-height: 32px; text-align: center; background: #1F6B57; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); } .en li::before { content: counter(s); }
 b { font-weight: 600; color: #fff; } .sh { display: inline-block; width: 15px; height: 20px; vertical-align: -4px; background: no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 20' fill='none' stroke='%23F3EFE4' stroke-width='1.4'%3E%3Cpath d='M4.5 7H1.5v12h12V7h-3M7.5 13V1.5M4 5l3.500-3.500L11 5'/%3E%3C/svg%3E"); }
-button { width: 100%; border: 0; height: 52px; font: 600 15px Alex, sans-serif; background: #F3EFE4; color: #061C18; clip-path: polygon(22px 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 22px 100%, 0 50%); }
+button { width: 100%; border: 0; height: 52px; font: 600 15px Vaz, sans-serif; background: #F3EFE4; color: #061C18; clip-path: polygon(22px 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 22px 100%, 0 50%); }
 .note { border: 1px solid #3C6354; padding: 10px 14px; } #guide .small { font-size: 12.5px; color: #8FAEA1; margin: 14px 0 0; }
